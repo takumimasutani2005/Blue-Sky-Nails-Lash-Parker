@@ -4,533 +4,471 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="img/image_123650291.JPG" type="image/x-icon">
-  <title>Blue Sky Nails & Lash Parker</title>
+  <title>Blue Sky Nails &amp; Lash Parker</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- NAV -->
   <header class="site-header">
-    <div class="container nav-container">
-      <div class="logo">
-        <a href="#home">
-          <img src="img/image_123650291.JPG" alt="Blue Sky Logo">
-          <span>Blue Sky Nails &amp; Lash Parker</span>
-        </a>
-      </div>
+    <div class="nav-inner">
+      <a class="logo" href="#home">
+        <img src="img/image_123650291.JPG" alt="Blue Sky Logo">
+        <span>Blue Sky Nails &amp; Lash</span>
+      </a>
 
       <nav class="nav">
         <ul class="nav-list">
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Services</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#drinks">Drinks</a></li>
+          <li><a href="#manicures">Manicures</a></li>
+          <li><a href="#pedicures">Pedicures</a></li>
+          <li><a href="#nails">Nail Services</a></li>
+          <li><a href="#lashes">Lashes</a></li>
+          <li><a href="#more">More</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+
+      <div class="nav-cta">
+        <a href="tel:3038059657" class="btn-call">Call Us</a>
+        <a href="#contact" class="btn-book">Book Now</a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle menu" onclick="this.closest('.site-header').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
+  <!-- HERO -->
   <section id="home" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Clean • Modern • Comfortable</p>
-        <h1>Elegant nail and lash care with clear pricing and an easy-to-browse menu.</h1>
-        <p class="hero-text">
-          Blue Sky Nails &amp; Lash Parker offers manicure, pedicure, acrylic, dip powder,
-          lash, waxing, and tinting services in a calm and welcoming space.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#menu" class="btn btn-dark">View Full Menu</a>
-          <a href="#contact" class="btn btn-light">Book / Contact</a>
-        </div>
-
-        <div class="hero-highlights">
-          <div class="highlight-card">
-            <strong>Clear Pricing</strong>
-            <span>Grouped services that are easy to scan</span>
-          </div>
-          <div class="highlight-card">
-            <strong>Salon Variety</strong>
-            <span>Nails, lashes, waxing, and tinting</span>
-          </div>
-          <div class="highlight-card">
-            <strong>Comfort First</strong>
-            <span>Clean atmosphere with professional care</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="hero-image-card">
-          <img src="img/image_50375937.JPG" alt="Blue Sky price list preview">
-        </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Parker, Colorado</p>
+      <h1>Blue Sky<br>Nails &amp; Lash</h1>
+      <p class="hero-address">18300 Cottonwood Dr, Suite 107-109, Parker, CO 80138</p>
+      <p class="hero-tagline">Manicures &bull; Pedicures &bull; Acrylics &bull; Lashes &bull; Waxing</p>
+      <div class="hero-buttons">
+        <a href="tel:3038059657" class="hero-btn hero-btn-outline">Call Us &mdash; (303) 805-9657</a>
+        <a href="#contact" class="hero-btn hero-btn-gold">Book Now</a>
       </div>
     </div>
   </section>
 
-  <section id="about" class="section">
-    <div class="container about-grid">
-      <div>
-        <div class="section-heading">
-          <p class="section-label">About</p>
-          <h2>A salon-style one-page layout with all of your service information added in organized groups.</h2>
-        </div>
-      </div>
-
-      <div class="section-body">
-        <p>
-          This version keeps your current warm neutral colors while making the site feel more like a real salon website.
-          Instead of relying only on menu images, the pricing is now written directly on the page so visitors can browse quickly.
-        </p>
-        <p>
-          The information is grouped into manicure and pedicure services, premium nail treatments, nail enhancements,
-          waxing, eyelashes, and tinting so the menu feels cleaner and easier to understand.
-        </p>
-        <p>
-          You can still keep your menu images for visual style, but now the website also works as a readable service menu.
-        </p>
-      </div>
+  <!-- HOURS STRIP -->
+  <div class="hours-strip">
+    <div class="hours-inner">
+      <div class="hours-item"><strong>Mon – Fri</strong><span>9:00 AM – 7:00 PM</span></div>
+      <div class="hours-divider"></div>
+      <div class="hours-item"><strong>Saturday</strong><span>9:00 AM – 6:00 PM</span></div>
+      <div class="hours-divider"></div>
+      <div class="hours-item"><strong>Sunday</strong><span>10:00 AM – 5:00 PM</span></div>
+      <div class="hours-divider"></div>
+      <div class="hours-item"><strong>Phone</strong><span><a href="tel:3038059657">(303) 805-9657</a></span></div>
     </div>
-  </section>
+  </div>
 
-  <section id="services" class="section section-alt">
+  <!-- MANICURES -->
+  <section id="manicures" class="service-section">
     <div class="container">
-      <div class="section-heading center">
-        <p class="section-label">Services</p>
-        <h2>Browse services by category</h2>
-        <p>These cards help visitors jump to the section they want instead of reading one long list.</p>
+      <div class="section-title">
+        <p class="gold-label">Nail Care</p>
+        <h2>Manicures</h2>
       </div>
-
-      <div class="service-groups service-groups-5">
-        <a class="service-group feature-card clickable-card" href="#mani-pedi">
-          <span class="service-tag">Core</span>
-          <h3>Manicure &amp; Pedicure</h3>
-          <p>Classic service, signature pedicures, kids menu, and enhancements.</p>
-        </a>
-
-        <a class="service-group feature-card clickable-card" href="#premium-nails">
-          <span class="service-tag">Nails</span>
-          <h3>Premium Nail Services</h3>
-          <p>Blue Sky Signature, CBD Therapy, dip powder, acrylic sets, and customizations.</p>
-        </a>
-
-        <a class="service-group feature-card clickable-card" href="#more-services">
-          <span class="service-tag">Beauty</span>
-          <h3>Waxing &amp; More</h3>
-          <p>Polish changes, removal, waxing, and salon add-on services.</p>
-        </a>
-
-        <a class="service-group feature-card clickable-card" href="#lashes-tinting">
-          <span class="service-tag">Lashes</span>
-          <h3>Eyelashes &amp; Tinting</h3>
-          <p>Classic, hybrid, volume sets, fills, tinting, and curl services.</p>
-        </a>
-
-        <a class="service-group feature-card clickable-card" href="#drinks">
-          <span class="service-tag">Drinks</span>
-          <h3>Drinks &amp; Snacks</h3>
-          <p>Wine, cocktails, soft drinks, coffee, hot chocolate, and light snacks.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section id="menu" class="section">
-    <div class="container">
-      <div class="section-heading center">
-        <p class="section-label">Full Menu</p>
-        <h2>Services and pricing</h2>
-        <p>All of the information from your service and drink menu images is organized below into clear sections.</p>
-      </div>
-
-      <div class="menu-quicklinks">
-        <a href="#mani-pedi">Manicure &amp; Pedicure</a>
-        <a href="#premium-nails">Premium Nails</a>
-        <a href="#more-services">More Services</a>
-        <a href="#lashes-tinting">Lashes &amp; Tinting</a>
-        <a href="#drinks">Drinks &amp; Snacks</a>
-      </div>
-
-      <section id="mani-pedi" class="menu-section-card">
-        <div class="menu-section-header">
-          <p class="section-label">Category 1</p>
-          <h3>Manicure &amp; Pedicure</h3>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>Classic Manicure</h3>
+          <p class="service-price">$25</p>
+          <p>Nail shaping, cuticle care, light massage, and regular polish.</p>
         </div>
-
-        <div class="menu-subsection">
-          <h4>Classic Manicure &amp; Pedicure</h4>
-          <div class="price-line"><span>Pedi</span><strong>$38</strong></div>
-          <div class="price-line"><span>Mani</span><strong>$25</strong></div>
-          <p class="menu-note">Our essential service for perfectly maintained hands and feet. Includes nail shaping, cuticle care, a light massage, and regular polish.</p>
+        <div class="service-card">
+          <h3>Gel / Shellac Manicure</h3>
+          <p class="service-price">$40</p>
+          <p>Long-lasting gel polish finish with cuticle care and hand massage.</p>
         </div>
-
-        <div class="menu-subsection">
-          <h4>Signature Pedicures</h4>
-          <p class="menu-note">All signature pedicures begin with the full classic pedicure and are enhanced with unique treatments.</p>
-
-          <div class="menu-tier">
-            <h5>Organic</h5>
-            <div class="price-trio"><span>Pedi $50</span><span>Mani $35</span><span>Combo $80</span></div>
-            <ul class="detail-list">
-              <li>Gentle callus removal</li>
-              <li>Exfoliating sugar scrub</li>
-              <li>Moisturizing masque &amp; hot towel wrap</li>
-              <li><strong>Scents:</strong> Orange Tangerine (Firming), Spearmint (Rejuvenating)</li>
-            </ul>
-          </div>
-
-          <div class="menu-tier">
-            <h5>Herbal</h5>
-            <div class="price-trio"><span>Pedi $58</span><span>Mani $40</span><span>Combo $95</span></div>
-            <ul class="detail-list">
-              <li>Gentle callus removal &amp; exfoliating sugar scrub</li>
-              <li>Hydrating cream masque &amp; hot oils</li>
-              <li>Warm paraffin treatment</li>
-              <li><strong>Scents:</strong> Green Tea (Soothing), Lavender Dream (Calming), Vanilla Cappuccino (Healing)</li>
-            </ul>
-          </div>
-
-          <div class="menu-tier">
-            <h5>Vegan</h5>
-            <div class="price-trio"><span>Pedi $68</span><span>Mani $45</span><span>Combo $110</span></div>
-            <ul class="detail-list">
-              <li>Gentle callus removal &amp; exfoliating salt scrub</li>
-              <li>Collagen-infused mud masque</li>
-              <li>Warm paraffin treatment &amp; hot oil massage</li>
-              <li><strong>Scent:</strong> Cucumber Cashmere (Calming &amp; Refreshing)</li>
-            </ul>
-          </div>
+        <div class="service-card">
+          <h3>Organic Manicure</h3>
+          <p class="service-price">$35</p>
+          <p>Exfoliating sugar scrub, moisturizing masque, and hot towel wrap. Scents: Orange Tangerine or Spearmint.</p>
         </div>
-
-        <div class="menu-two-col">
-          <div class="menu-subsection compact">
-            <h4>For Our Young Guests (12 &amp; Under)</h4>
-            <div class="price-line"><span>Pedi</span><strong>$30</strong></div>
-            <div class="price-line"><span>Mani</span><strong>$20</strong></div>
-            <p class="menu-note">A gentle classic service for younger guests. Upgrades are available; please inquire.</p>
-          </div>
-
-          <div class="menu-subsection compact">
-            <h4>Service Enhancements</h4>
-            <div class="price-line"><span>Gel / Shellac Polish</span><strong>$15</strong></div>
-            <div class="price-line"><span>Paraffin Wax Treatment</span><strong>$15</strong></div>
-            <div class="price-line"><span>Hot Stone Massage</span><strong>$15</strong></div>
-            <div class="price-line"><span>Sugar Scrub Exfoliation</span><strong>$10</strong></div>
-          </div>
+        <div class="service-card">
+          <h3>Herbal Manicure</h3>
+          <p class="service-price">$40</p>
+          <p>Hydrating cream masque, hot oils, and warm paraffin treatment. Scents: Green Tea, Lavender, or Vanilla Cappuccino.</p>
         </div>
-      </section>
-
-      <section id="premium-nails" class="menu-section-card">
-        <div class="menu-section-header">
-          <p class="section-label">Category 2</p>
-          <h3>Premium Nail Services</h3>
+        <div class="service-card">
+          <h3>Vegan Manicure</h3>
+          <p class="service-price">$45</p>
+          <p>Salt scrub, collagen-infused mud masque, paraffin wrap, and hot oil massage. Scent: Cucumber Cashmere.</p>
         </div>
-
-        <div class="menu-subsection split-pricing">
-          <div>
-            <h4>Blue Sky Signature</h4>
-            <p class="menu-note">A luxurious treatment that smooths, detoxifies, and deeply hydrates for a soft, refreshed finish.</p>
-            <ul class="detail-list">
-              <li><strong>Restore &amp; Refine:</strong> Callus removal and revitalizing salt scrub</li>
-              <li><strong>Detox &amp; Relax:</strong> Marine mud mask and hot stone massage</li>
-              <li><strong>Hydrate &amp; Glow:</strong> Paraffin wrap and candle massage</li>
-            </ul>
-          </div>
-          <div class="price-stack">
-            <div><span>Pedicure</span><strong>$78</strong></div>
-            <div><span>Manicure</span><strong>$50</strong></div>
-            <div><span>Combo</span><strong>$125</strong></div>
-          </div>
+        <div class="service-card">
+          <h3>Blue Sky Signature Manicure</h3>
+          <p class="service-price">$50</p>
+          <p>Revitalizing salt scrub, marine mud mask, hot stone massage, paraffin wrap, and candle massage.</p>
         </div>
-
-        <div class="menu-subsection split-pricing">
-          <div>
-            <h4>CBD Therapy</h4>
-            <p class="menu-note">A therapeutic treatment designed to calm inflammation, relieve tension, and restore balance.</p>
-            <ul class="detail-list">
-              <li><strong>Soothe &amp; Relieve:</strong> Warm CBD soak relaxes tired joints and muscles</li>
-              <li><strong>Renew &amp; Enhance:</strong> Gentle exfoliation refines skin and boosts absorption</li>
-              <li><strong>Restore &amp; Unwind:</strong> Precision CBD massage eases deep tension</li>
-            </ul>
-          </div>
-          <div class="price-stack">
-            <div><span>Pedicure</span><strong>$95</strong></div>
-            <div><span>Manicure</span><strong>$60</strong></div>
-            <div><span>Combo</span><strong>$150</strong></div>
-          </div>
+        <div class="service-card">
+          <h3>CBD Therapy Manicure</h3>
+          <p class="service-price">$60</p>
+          <p>Warm CBD soak, gentle exfoliation, and precision CBD massage to ease tension and restore balance.</p>
         </div>
-
-        <div class="menu-two-col menu-two-col-wide">
-          <div class="menu-subsection compact">
-            <h4>Dip Powder</h4>
-            <div class="price-line"><span>Color Application (on natural nails)</span><strong>$50</strong></div>
-            <div class="price-line"><span>French Application</span><strong>$60</strong></div>
-            <div class="price-line"><span>Ombre Application</span><strong>$65</strong></div>
-            <div class="price-line"><span>Add Full Manicure (includes cuticle care &amp; massage)</span><strong>From $10</strong></div>
-            <div class="price-line"><span>Add Nail Tips for Length</span><strong>From $7</strong></div>
-          </div>
-
-          <div class="menu-subsection compact">
-            <h4>À La Carte &amp; Customizations</h4>
-            <div class="price-line"><span>Extended Nail Length</span><strong>From +$7</strong></div>
-            <div class="price-line"><span>Specialty Shaping (Coffin, Almond, Stiletto)</span><strong>+$5</strong></div>
-            <div class="price-line"><span>Nail Art &amp; Custom Designs</span><strong>Priced upon consultation</strong></div>
-          </div>
-        </div>
-
-        <div class="menu-subsection">
-          <h4>Acrylic Sets</h4>
-          <div class="price-table">
-            <div class="price-table-head">
-              <span>Type</span>
-              <span>Full Set</span>
-              <span>Fill-In</span>
-            </div>
-            <div class="price-table-row"><span>Regular</span><span>$45</span><span>$35</span></div>
-            <div class="price-table-row"><span>Pink &amp; White</span><span>$70</span><span>$60</span></div>
-            <div class="price-table-row"><span>Color Acrylic</span><span>$60</span><span>$50</span></div>
-            <div class="price-table-row"><span>Color Acrylic Tips</span><span>$70</span><span>$60</span></div>
-            <div class="price-table-row"><span>Ombre</span><span>$65</span><span>$55</span></div>
-          </div>
-        </div>
-        <div class="menu-subsection">
-          <h4>Gel Nails</h4>
-
-          <div class="price-table">
-            <div class="price-table-head">
-              <span>Type</span>
-              <span>Full Set</span>
-              <span>Fill</span>
-            </div>
-
-            <div class="price-table-row">
-              <span>Gel X</span>
-              <span>$70</span>
-              <span>$60</span>
-            </div>
-
-            <div class="price-table-row">
-              <span>Gel Builder</span>
-              <span>$65</span>
-              <span>$55</span>
-            </div>
-
-            <div class="price-table-row">
-              <span>Tap Gel</span>
-              <span>$65</span>
-              <span>$55</span>
-            </div>
-          </div>
-        </div>
-
-      </section>
-
-      <section id="more-services" class="menu-section-card">
-        <div class="menu-section-header">
-          <p class="section-label">Category 3</p>
-          <h3>More Services</h3>
-        </div>
-
-        <div class="menu-two-col menu-two-col-wide">
-          <div class="menu-subsection compact">
-            <h4>Polish Change</h4>
-            <div class="price-line"><span>Hands</span><strong>$15</strong></div>
-            <div class="price-line"><span>Toes</span><strong>$15</strong></div>
-          </div>
-
-          <div class="menu-subsection compact">
-            <h4>Gel Polish Change</h4>
-            <div class="price-line"><span>Hands</span><strong>$27</strong></div>
-            <div class="price-line"><span>Toes</span><strong>$30</strong></div>
-          </div>
-        </div>
-
-        <div class="menu-subsection compact">
-          <h4>Additional Nail Services</h4>
-          <div class="price-line"><span>Gel Change on Acrylic</span><strong>$28</strong></div>
-          <div class="price-line"><span>Gel / Dip / Acrylic Removal</span><strong>$15</strong></div>
-          <div class="price-line"><span>Cuticle Trim</span><strong>$5</strong></div>
-          <div class="price-line"><span>Hot Candle Paraffin</span><strong>$15</strong></div>
-          <div class="price-line"><span>Paraffin Wax Treatment</span><strong>$15</strong></div>
-          <div class="price-line"><span>Hot Stone</span><strong>$15</strong></div>
-          <div class="price-line"><span>Sugar Scrub</span><strong>$10</strong></div>
-        </div>
-
-        <div class="menu-subsection compact">
-          <h4>Waxing</h4>
-          <div class="price-line"><span>Eyebrow</span><strong>$15</strong></div>
-          <div class="price-line"><span>Lip</span><strong>$10</strong></div>
-          <div class="price-line"><span>Chin</span><strong>$10</strong></div>
-          <div class="price-line"><span>Whole Face</span><strong>$50</strong></div>
-          <div class="price-line"><span>Bikini</span><strong>$45+</strong></div>
-          <div class="price-line"><span>Half Legs</span><strong>$50+</strong></div>
-          <div class="price-line"><span>Full Legs</span><strong>$75+</strong></div>
-          <div class="price-line"><span>Underarms</span><strong>$25+</strong></div>
-          <div class="price-line"><span>Half Arms</span><strong>$30+</strong></div>
-          <div class="price-line"><span>Full Arms</span><strong>$40+</strong></div>
-          <div class="price-line"><span>Back</span><strong>$45+</strong></div>
-          <div class="price-line"><span>Neck</span><strong>$35+</strong></div>
-        </div>
-      </section>
-
-      <section id="lashes-tinting" class="menu-section-card">
-        <div class="menu-section-header">
-          <p class="section-label">Category 4</p>
-          <h3>Eyelashes &amp; Tinting</h3>
-        </div>
-
-        <div class="menu-two-col menu-two-col-wide">
-          <div class="menu-subsection compact">
-            <h4>Eyelashes</h4>
-            <div class="price-line"><span>Classic Set</span><strong>$150+</strong></div>
-            <div class="price-line"><span>Hybrid Set</span><strong>$175+</strong></div>
-            <div class="price-line"><span>Volume Set</span><strong>$220</strong></div>
-            <div class="price-line"><span>Classic Fill</span><strong>$55+</strong></div>
-            <div class="price-line"><span>Hybrid Fill</span><strong>$65+</strong></div>
-            <div class="price-line"><span>Volume Fill</span><strong>$75+</strong></div>
-            <div class="price-line"><span>Lash Removal</span><strong>$30</strong></div>
-          </div>
-
-          <div class="menu-subsection compact">
-            <h4>Tinting</h4>
-            <div class="price-line"><span>Eyebrow Tint</span><strong>$35</strong></div>
-            <div class="price-line"><span>Eyelash Tint</span><strong>$35</strong></div>
-            <div class="price-line"><span>Eyelash Curl</span><strong>$70</strong></div>
-            <div class="price-line"><span>Eyelash Tint &amp; Curl</span><strong>$85</strong></div>
-          </div>
-        </div>
-      </section>
-
-      <section id="drinks" class="menu-section-card">
-        <div class="menu-section-header">
-          <p class="section-label">Category 5</p>
-          <h3>Drinks &amp; Snacks</h3>
-        </div>
-
-        <div class="menu-two-col menu-two-col-wide">
-          <div class="menu-subsection compact">
-            <h4>Red Wine</h4>
-            <div class="simple-list">
-              <span>Cabernet Sauvignon</span>
-              <span>Merlot</span>
-              <span>Pinot Noir</span>
-            </div>
-          </div>
-
-          <div class="menu-subsection compact">
-            <h4>White Wine &amp; Rosé</h4>
-            <div class="simple-list">
-              <span>Pinot Grigio</span>
-              <span>Sauvignon Blanc</span>
-              <span>Opaline Brut Rosé</span>
-            </div>
-            <div class="price-stack price-stack-spaced top-gap">
-              <div><span>Per Glass</span><strong>$7</strong></div>
-              <div><span>Per Bottle</span><strong>$29</strong></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="menu-two-col menu-two-col-wide">
-          <div class="menu-subsection compact">
-            <h4>Other Drinks</h4>
-            <div class="price-line"><span>Mimosa</span><strong>$7 / Glass</strong></div>
-            <div class="price-line"><span>Margarita</span><strong>$7 / Glass</strong></div>
-            <div class="price-line"><span>Beer (Bud Light)</span><strong>$4</strong></div>
-          </div>
-
-          <div class="menu-subsection compact">
-            <h4>Non-Alcoholic</h4>
-            <div class="price-line"><span>Strawberry Soda</span><strong>$4</strong></div>
-            <div class="price-line"><span>Coffee</span><strong>$4</strong></div>
-            <div class="price-line"><span>Hot Chocolate</span><strong>$4</strong></div>
-          </div>
-        </div>
-
-        <div class="menu-subsection compact">
-          <h4>Snacks</h4>
-          <div class="price-line"><span>Fruit Plates</span><strong>$12</strong></div>
-          <div class="price-line"><span>Popcorn</span><strong>$6</strong></div>
-          <div class="price-line"><span>Cracker and Cheese Plate</span><strong>$10</strong></div>
-        </div>
-      </section>
-
-      <div class="menu-image-strip menu-image-strip-3">
-        <div class="menu-item">
-          <img src="img/image_50375937.JPG" alt="Manicure and pedicure price list image">
-        </div>
-        <div class="menu-item">
-          <img src="img/image_50375937.JPG" alt="More services price list image">
-        </div>
-        <div class="menu-item">
-          <img src="img/image_50375937.JPG" alt="Drinks menu image">
+        <div class="service-card">
+          <h3>Kids Manicure (12 &amp; Under)</h3>
+          <p class="service-price">$20</p>
+          <p>A gentle classic manicure for younger guests. Upgrades available upon request.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="gallery" class="section section-alt">
+  <!-- PEDICURES -->
+  <section id="pedicures" class="service-section section-alt">
     <div class="container">
-      <div class="section-heading center">
-        <p class="section-label">Gallery</p>
-        <h2>Show your work and salon atmosphere</h2>
-        <p>Keep this section for real nail photos, interior pictures, or branded detail shots.</p>
+      <div class="section-title">
+        <p class="gold-label">Foot Care</p>
+        <h2>Pedicures</h2>
+      </div>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>Classic Pedicure</h3>
+          <p class="service-price">$38</p>
+          <p>Nail shaping, cuticle care, light massage, and regular polish.</p>
+        </div>
+        <div class="service-card">
+          <h3>Organic Pedicure</h3>
+          <p class="service-price">$50</p>
+          <p class="combo-note">Combo: $80</p>
+          <p>Callus removal, sugar scrub, moisturizing masque, and hot towel wrap.</p>
+        </div>
+        <div class="service-card">
+          <h3>Herbal Pedicure</h3>
+          <p class="service-price">$58</p>
+          <p class="combo-note">Combo: $95</p>
+          <p>Callus removal, sugar scrub, hydrating masque, hot oils, and warm paraffin treatment.</p>
+        </div>
+        <div class="service-card">
+          <h3>Vegan Pedicure</h3>
+          <p class="service-price">$68</p>
+          <p class="combo-note">Combo: $110</p>
+          <p>Salt scrub, collagen mud masque, warm paraffin, and hot oil massage. Scent: Cucumber Cashmere.</p>
+        </div>
+        <div class="service-card">
+          <h3>Blue Sky Signature Pedicure</h3>
+          <p class="service-price">$78</p>
+          <p class="combo-note">Combo: $125</p>
+          <p>Salt scrub, marine mud mask, hot stone massage, paraffin wrap, and candle massage.</p>
+        </div>
+        <div class="service-card">
+          <h3>CBD Therapy Pedicure</h3>
+          <p class="service-price">$95</p>
+          <p class="combo-note">Combo: $150</p>
+          <p>Warm CBD soak, exfoliation, and precision CBD massage for deep tension relief.</p>
+        </div>
+        <div class="service-card">
+          <h3>Kids Pedicure (12 &amp; Under)</h3>
+          <p class="service-price">$30</p>
+          <p>A gentle classic pedicure for younger guests. Upgrades available upon request.</p>
+        </div>
+        <div class="service-card enhancements-card">
+          <h3>Pedicure Enhancements</h3>
+          <ul class="enhancement-list">
+            <li><span>Gel / Shellac Polish</span><strong>+$15</strong></li>
+            <li><span>Paraffin Wax Treatment</span><strong>+$15</strong></li>
+            <li><span>Hot Stone Massage</span><strong>+$15</strong></li>
+            <li><span>Sugar Scrub Exfoliation</span><strong>+$10</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAIL ENHANCEMENTS -->
+  <section id="nails" class="service-section">
+    <div class="container">
+      <div class="section-title">
+        <p class="gold-label">Enhancements</p>
+        <h2>Nail Services</h2>
       </div>
 
+      <div class="service-grid">
+        <!-- Dip Powder -->
+        <div class="service-card">
+          <h3>Dip Powder</h3>
+          <ul class="price-list">
+            <li><span>Color (natural nails)</span><strong>$50</strong></li>
+            <li><span>French</span><strong>$60</strong></li>
+            <li><span>Ombre</span><strong>$65</strong></li>
+            <li><span>+ Full Manicure</span><strong>From $10</strong></li>
+            <li><span>+ Nail Tips</span><strong>From $7</strong></li>
+          </ul>
+        </div>
+
+        <!-- Acrylic Sets -->
+        <div class="service-card">
+          <h3>Acrylic Sets</h3>
+          <table class="price-table">
+            <thead><tr><th>Type</th><th>Full Set</th><th>Fill-In</th></tr></thead>
+            <tbody>
+              <tr><td>Regular</td><td>$45</td><td>$35</td></tr>
+              <tr><td>Pink &amp; White</td><td>$70</td><td>$60</td></tr>
+              <tr><td>Color Acrylic</td><td>$60</td><td>$50</td></tr>
+              <tr><td>Color Acrylic Tips</td><td>$70</td><td>$60</td></tr>
+              <tr><td>Ombre</td><td>$65</td><td>$55</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Gel Nails -->
+        <div class="service-card">
+          <h3>Gel Nails</h3>
+          <table class="price-table">
+            <thead><tr><th>Type</th><th>Full Set</th><th>Fill</th></tr></thead>
+            <tbody>
+              <tr><td>Gel X</td><td>$70</td><td>$60</td></tr>
+              <tr><td>Gel Builder</td><td>$65</td><td>$55</td></tr>
+              <tr><td>Tap Gel</td><td>$65</td><td>$55</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Polish / Other -->
+        <div class="service-card">
+          <h3>Polish &amp; Removal</h3>
+          <ul class="price-list">
+            <li><span>Polish Change – Hands</span><strong>$15</strong></li>
+            <li><span>Polish Change – Toes</span><strong>$15</strong></li>
+            <li><span>Gel Polish Change – Hands</span><strong>$27</strong></li>
+            <li><span>Gel Polish Change – Toes</span><strong>$30</strong></li>
+            <li><span>Gel Change on Acrylic</span><strong>$28</strong></li>
+            <li><span>Gel / Dip / Acrylic Removal</span><strong>$15</strong></li>
+          </ul>
+        </div>
+
+        <!-- Customizations -->
+        <div class="service-card">
+          <h3>Customizations</h3>
+          <ul class="price-list">
+            <li><span>Extended Nail Length</span><strong>From +$7</strong></li>
+            <li><span>Coffin / Almond / Stiletto Shape</span><strong>+$5</strong></li>
+            <li><span>Nail Art &amp; Custom Designs</span><strong>Upon consultation</strong></li>
+            <li><span>Cuticle Trim</span><strong>$5</strong></li>
+          </ul>
+        </div>
+
+        <!-- Add-ons -->
+        <div class="service-card">
+          <h3>Add-On Treatments</h3>
+          <ul class="price-list">
+            <li><span>Hot Candle Paraffin</span><strong>$15</strong></li>
+            <li><span>Paraffin Wax Treatment</span><strong>$15</strong></li>
+            <li><span>Hot Stone</span><strong>$15</strong></li>
+            <li><span>Sugar Scrub</span><strong>$10</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LASHES -->
+  <section id="lashes" class="service-section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <p class="gold-label">Eye Beauty</p>
+        <h2>Lashes &amp; Tinting</h2>
+      </div>
+      <div class="service-grid service-grid-2">
+        <div class="service-card">
+          <h3>Eyelash Extensions</h3>
+          <ul class="price-list">
+            <li><span>Classic Set</span><strong>$150+</strong></li>
+            <li><span>Hybrid Set</span><strong>$175+</strong></li>
+            <li><span>Volume Set</span><strong>$220</strong></li>
+            <li><span>Classic Fill</span><strong>$55+</strong></li>
+            <li><span>Hybrid Fill</span><strong>$65+</strong></li>
+            <li><span>Volume Fill</span><strong>$75+</strong></li>
+            <li><span>Lash Removal</span><strong>$30</strong></li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Tinting &amp; Curl</h3>
+          <ul class="price-list">
+            <li><span>Eyebrow Tint</span><strong>$35</strong></li>
+            <li><span>Eyelash Tint</span><strong>$35</strong></li>
+            <li><span>Eyelash Curl</span><strong>$70</strong></li>
+            <li><span>Eyelash Tint &amp; Curl</span><strong>$85</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAXING -->
+  <section id="more" class="service-section">
+    <div class="container">
+      <div class="section-title">
+        <p class="gold-label">Hair Removal</p>
+        <h2>Waxing</h2>
+      </div>
+      <div class="service-grid service-grid-3">
+        <div class="service-card">
+          <h3>Face</h3>
+          <ul class="price-list">
+            <li><span>Eyebrow</span><strong>$15</strong></li>
+            <li><span>Lip</span><strong>$10</strong></li>
+            <li><span>Chin</span><strong>$10</strong></li>
+            <li><span>Whole Face</span><strong>$50</strong></li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Body</h3>
+          <ul class="price-list">
+            <li><span>Underarms</span><strong>$25+</strong></li>
+            <li><span>Half Arms</span><strong>$30+</strong></li>
+            <li><span>Full Arms</span><strong>$40+</strong></li>
+            <li><span>Back</span><strong>$45+</strong></li>
+            <li><span>Neck</span><strong>$35+</strong></li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Legs &amp; Bikini</h3>
+          <ul class="price-list">
+            <li><span>Bikini</span><strong>$45+</strong></li>
+            <li><span>Half Legs</span><strong>$50+</strong></li>
+            <li><span>Full Legs</span><strong>$75+</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DRINKS -->
+  <section class="service-section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <p class="gold-label">Refreshments</p>
+        <h2>Drinks &amp; Snacks</h2>
+      </div>
+      <div class="service-grid service-grid-3">
+        <div class="service-card">
+          <h3>Wine</h3>
+          <p class="combo-note">$7 / glass &mdash; $29 / bottle</p>
+          <ul class="simple-list">
+            <li>Cabernet Sauvignon</li>
+            <li>Merlot</li>
+            <li>Pinot Noir</li>
+            <li>Pinot Grigio</li>
+            <li>Sauvignon Blanc</li>
+            <li>Opaline Brut Rosé</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Cocktails &amp; Beer</h3>
+          <ul class="price-list">
+            <li><span>Mimosa</span><strong>$7</strong></li>
+            <li><span>Margarita</span><strong>$7</strong></li>
+            <li><span>Beer (Bud Light)</span><strong>$4</strong></li>
+          </ul>
+          <h3 style="margin-top:18px;">Non-Alcoholic</h3>
+          <ul class="price-list">
+            <li><span>Strawberry Soda</span><strong>$4</strong></li>
+            <li><span>Coffee</span><strong>$4</strong></li>
+            <li><span>Hot Chocolate</span><strong>$4</strong></li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Snacks</h3>
+          <ul class="price-list">
+            <li><span>Fruit Plates</span><strong>$12</strong></li>
+            <li><span>Popcorn</span><strong>$6</strong></li>
+            <li><span>Cracker &amp; Cheese Plate</span><strong>$10</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-title">
+        <p class="gold-label">Our Work</p>
+        <h2>Client Gallery</h2>
+      </div>
       <div class="gallery-grid">
-        <div class="gallery-item tall">
-          <img src="https://via.placeholder.com/700x900?text=Nail+Design+1" alt="Nail style example 1">
-        </div>
-        <div class="gallery-item">
-          <img src="https://via.placeholder.com/700x420?text=Nail+Design+2" alt="Nail style example 2">
-        </div>
-        <div class="gallery-item">
-          <img src="https://via.placeholder.com/700x420?text=Salon+Interior" alt="Salon interior placeholder">
-        </div>
-        <div class="gallery-item wide">
-          <img src="https://via.placeholder.com/1200x500?text=Blue+Sky+Nails+%26+Lash" alt="Salon brand image placeholder">
-        </div>
+        <div class="gallery-item"><img src="img/image_50375937.JPG" alt="Service menu preview"></div>
+        <div class="gallery-item"><img src="img/image_50375937.JPG" alt="Nail design 2"></div>
+        <div class="gallery-item"><img src="img/image_50375937.JPG" alt="Nail design 3"></div>
+        <div class="gallery-item"><img src="img/image_50375937.JPG" alt="Nail design 4"></div>
+        <div class="gallery-item"><img src="img/image_50375937.JPG" alt="Nail design 5"></div>
+        <div class="gallery-item"><img src="img/image_50375937.JPG" alt="Nail design 6"></div>
       </div>
     </div>
   </section>
 
-  <section id="contact" class="section">
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
     <div class="container">
-      <div class="section-heading center">
-        <p class="section-label">Contact</p>
-        <h2>Visit us or book your appointment</h2>
-        <p>Clear contact information helps visitors book quickly after browsing the menu.</p>
+      <div class="section-title">
+        <p class="gold-label">Visit Us</p>
+        <h2>Location &amp; Contact</h2>
       </div>
-
       <div class="contact-grid">
-        <div class="contact-card">
+        <div class="contact-block">
           <h3>Address</h3>
-          <p>18300 Cottonwood Dr Suite 107-109, Parker, CO 80138</p>
+          <p>18300 Cottonwood Dr<br>Suite 107-109<br>Parker, CO 80138</p>
         </div>
-
-        <div class="contact-card">
+        <div class="contact-block">
           <h3>Phone</h3>
           <p><a href="tel:3038059657">(303) 805-9657</a></p>
         </div>
-
-        <div class="contact-card">
-          <h3>Business Hours</h3>
-          <p>Mon - Fri: 9am - 7pm</p>
-          <p>Sat: 9am - 6pm</p>
-          <p>Sun: 10am - 5pm</p>
+        <div class="contact-block">
+          <h3>Hours</h3>
+          <p>Mon – Fri: 9:00 AM – 7:00 PM<br>
+             Saturday: 9:00 AM – 6:00 PM<br>
+             Sunday: 10:00 AM – 5:00 PM</p>
+        </div>
+        <div class="contact-block">
+          <h3>Book an Appointment</h3>
+          <p>Walk-ins welcome. Call us to schedule.</p>
+          <a href="tel:3038059657" class="btn-book-lg">Call to Book</a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- FOOTER -->
   <footer class="site-footer">
-    <div class="container footer-content">
-      <p>Blue Sky Nails &amp; Lash Parker</p>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="img/image_123650291.JPG" alt="Blue Sky Logo">
+        <p>Blue Sky Nails &amp; Lash Parker</p>
+        <p>18300 Cottonwood Dr, Suite 107-109<br>Parker, CO 80138</p>
+        <p><a href="tel:3038059657">(303) 805-9657</a></p>
+      </div>
+      <div class="footer-nav">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#manicures">Manicures</a></li>
+          <li><a href="#pedicures">Pedicures</a></li>
+          <li><a href="#nails">Nail Services</a></li>
+          <li><a href="#lashes">Lashes</a></li>
+          <li><a href="#more">Waxing</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <h4>Hours</h4>
+        <p>Mon – Fri: 9:00 AM – 7:00 PM</p>
+        <p>Saturday: 9:00 AM – 6:00 PM</p>
+        <p>Sunday: 10:00 AM – 5:00 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
       <p>&copy; 2026 Blue Sky Nails &amp; Lash Parker. All rights reserved.</p>
     </div>
   </footer>
-  
+
 </body>
 </html>
