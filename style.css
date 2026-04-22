@@ -213,7 +213,10 @@ ul { list-style: none; }
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: url('img/image_50375937.JPG') center/cover no-repeat;
+  background-image: url('img/sill_upperleft.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: left top;
 }
 
 .hero-overlay {
