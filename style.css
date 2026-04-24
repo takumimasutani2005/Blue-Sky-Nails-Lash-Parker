@@ -392,6 +392,10 @@ ul { list-style: none; }
   padding: 88px 0;
 }
 
+#manicures, #nails, #more {
+  background-color: #fdfaf7;
+}
+
 .section-alt {
   background: var(--alt-bg);
 }
