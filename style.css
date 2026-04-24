@@ -396,8 +396,110 @@ ul { list-style: none; }
   background-color: #fdfaf7;
 }
 
+#manicures, #pedicures, #nails, #more {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-slideshow {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.bg-slideshow .bg-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.5s ease;
+}
+
+.bg-slideshow .bg-slide.active {
+  opacity: 1;
+}
+
+#manicures .container, #pedicures .container, #nails .container, #more .container {
+  position: relative;
+  z-index: 1;
+}
+
 .section-alt {
   background: var(--alt-bg);
+}
+
+#drinks {
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('img/gallery/bar1.jpeg');
+  background-size: cover;
+  background-position: center;
+  min-height: 400px;
+}
+
+#drinks .section-title h2 {
+  color: #fff;
+}
+
+#lashes {
+  position: relative;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+#lashes::before,
+#lashes::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  animation: lashesFade 8s infinite;
+}
+
+#lashes::before {
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('img/eyelash/pexels-estoymhrb-20765765.jpg');
+}
+
+#lashes::after {
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('img/eyelash/pexels-milangel-melendez-1162121836-21412169.jpg');
+  animation-delay: 4s;
+}
+
+@keyframes lashesFade {
+  0%, 45%  { opacity: 1; }
+  50%, 95% { opacity: 0; }
+  100%     { opacity: 1; }
+}
+
+#lashes .container {
+  position: relative;
+  z-index: 1;
+}
+
+#lashes .section-title h2 {
+  color: #fff;
+}
+
+.lashes-content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
+}
+
+.lashes-content.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.drinks-content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease 0.6s, transform 0.8s ease 0.6s;
+}
+
+.drinks-content.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .service-grid {

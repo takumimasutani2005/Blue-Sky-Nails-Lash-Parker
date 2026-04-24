@@ -71,6 +71,7 @@
 
   <!-- MANICURES -->
   <section id="manicures" class="service-section">
+    <div class="bg-slideshow" id="manicures-bg"></div>
     <div class="container">
       <div class="section-title">
         <p class="gold-label">Nail Care</p>
@@ -123,6 +124,7 @@
 
   <!-- PEDICURES -->
   <section id="pedicures" class="service-section section-alt">
+    <div class="bg-slideshow" id="pedicures-bg"></div>
     <div class="container">
       <div class="section-title">
         <p class="gold-label">Foot Care</p>
@@ -184,6 +186,7 @@
 
   <!-- NAIL ENHANCEMENTS -->
   <section id="nails" class="service-section">
+    <div class="bg-slideshow" id="nails-bg"></div>
     <div class="container">
       <div class="section-title">
         <p class="gold-label">Enhancements</p>
@@ -272,6 +275,7 @@
   <!-- LASHES -->
   <section id="lashes" class="service-section section-alt">
     <div class="container">
+      <div class="lashes-content">
       <div class="section-title">
         <p class="gold-label">Eye Beauty</p>
         <h2>Lashes &amp; Tinting</h2>
@@ -299,11 +303,13 @@
           </ul>
         </div>
       </div>
+      </div>
     </div>
   </section>
 
   <!-- WAXING -->
   <section id="more" class="service-section">
+    <div class="bg-slideshow" id="waxing-bg"></div>
     <div class="container">
       <div class="section-title">
         <p class="gold-label">Hair Removal</p>
@@ -342,8 +348,9 @@
   </section>
 
   <!-- DRINKS -->
-  <section class="service-section section-alt">
+  <section id="drinks" class="service-section section-alt">
     <div class="container">
+      <div class="drinks-content">
       <div class="section-title">
         <p class="gold-label">Refreshments</p>
         <h2>Drinks &amp; Snacks</h2>
@@ -383,6 +390,7 @@
             <li><span>Cracker &amp; Cheese Plate</span><strong>$10</strong></li>
           </ul>
         </div>
+      </div>
       </div>
     </div>
   </section>
@@ -470,5 +478,77 @@
     </div>
   </footer>
 
+<script>
+  const revealSections = [
+    { section: document.getElementById('drinks'), content: '.drinks-content' },
+    { section: document.getElementById('lashes'), content: '.lashes-content' },
+  ];
+
+  revealSections.forEach(({ section, content }) => {
+    const contentEl = section.querySelector(content);
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          contentEl.classList.add('visible');
+          observer.disconnect();
+        }
+      });
+    }, { threshold: 0.2 });
+    observer.observe(section);
+  });
+
+  function initSlideshow(containerId, images) {
+    const bgContainer = document.getElementById(containerId);
+    const slides = images.map((src, i) => {
+      const div = document.createElement('div');
+      div.className = 'bg-slide' + (i === 0 ? ' active' : '');
+      div.style.backgroundImage = `linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)), url('${src}')`;
+      bgContainer.appendChild(div);
+      return div;
+    });
+    let current = 0;
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  }
+
+  const manicureImages = [
+    'img/Manicures/pexels-abolfazl-zarghami-465901605-17471377.jpg',
+    'img/Manicures/pexels-cottonbro-3997381.jpg',
+    'img/Manicures/pexels-dmitry-ovsyannikov-271243380-27913837.jpg',
+    'img/Manicures/pexels-svliiim-34971940.jpg',
+  ];
+
+  initSlideshow('manicures-bg', manicureImages);
+
+  const pedicureImages = [
+    'img/Pedicures/konstantin-shmatov-WBuwkanEPiM-unsplash.jpg',
+    'img/Pedicures/pexels-karola-g-4963822.jpg',
+    'img/Pedicures/pexels-koolshooters-8945996.jpg',
+  ];
+
+  initSlideshow('pedicures-bg', pedicureImages);
+
+  const nailImages = [
+    'img/Nail_services/pexels-cottonbro-5871920.jpg',
+    'img/Nail_services/pexels-ekaterina-bogdanova-402204481-35013068.jpg',
+    'img/Nail_services/pexels-kenzero14-20661202.jpg',
+    'img/Nail_services/pexels-linda-markaj-449376348-15491630.jpg',
+    'img/Nail_services/pexels-oswal-darks-523820192-16363470.jpg',
+  ];
+
+  initSlideshow('nails-bg', nailImages);
+
+  const waxingImages = [
+    'img/Waxing/pexels-andreamostiphotography-18127468.jpg',
+    'img/Waxing/pexels-farhad-19239109.jpg',
+    'img/Waxing/pexels-kerimeveyik-16100096.jpg',
+    'img/Waxing/pexels-shkrabaanthony-5178009.jpg',
+  ];
+
+  initSlideshow('waxing-bg', waxingImages);
+</script>
 </body>
 </html>
