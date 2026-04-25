@@ -565,15 +565,32 @@
     siteHeader.classList.remove('open');
   }
 
+  // Close on scroll with debounce so it doesn't snap shut immediately
+  let scrollCloseTimer = null;
   window.addEventListener('scroll', () => {
     if (isMobile() && siteHeader.classList.contains('open')) {
-      closeMenu();
+      clearTimeout(scrollCloseTimer);
+      scrollCloseTimer = setTimeout(closeMenu, 250);
     }
   }, { passive: true });
 
+  // On nav link click: close menu first, then scroll after animation finishes
   document.querySelectorAll('.nav-list a').forEach(link => {
-    link.addEventListener('click', () => {
-      if (isMobile()) closeMenu();
+    link.addEventListener('click', (e) => {
+      if (!isMobile()) return;
+      const href = link.getAttribute('href');
+      if (href && href.startsWith('#')) {
+        e.preventDefault();
+        closeMenu();
+        setTimeout(() => {
+          const target = document.querySelector(href);
+          if (target) {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            target.classList.add('section-reveal');
+            setTimeout(() => target.classList.remove('section-reveal'), 900);
+          }
+        }, 320);
+      }
     });
   });
 </script>

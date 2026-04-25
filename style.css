@@ -179,6 +179,15 @@ ul { list-style: none; }
   display: contents;
 }
 
+@keyframes sectionReveal {
+  0%   { opacity: 0.5; transform: translateY(6px); }
+  100% { opacity: 1;   transform: translateY(0); }
+}
+
+.section-reveal {
+  animation: sectionReveal 0.7s ease forwards;
+}
+
 @media (max-width: 900px) {
   .hamburger { display: flex; }
 
