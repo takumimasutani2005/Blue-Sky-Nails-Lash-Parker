@@ -551,6 +551,29 @@
   ];
 
   initSlideshow('waxing-bg', waxingImages);
+
+  // Mobile hamburger: close on scroll or nav link click
+  const siteHeader = document.querySelector('.site-header');
+
+  function isMobile() {
+    return window.innerWidth <= 900;
+  }
+
+  function closeMenu() {
+    siteHeader.classList.remove('open');
+  }
+
+  window.addEventListener('scroll', () => {
+    if (isMobile() && siteHeader.classList.contains('open')) {
+      closeMenu();
+    }
+  }, { passive: true });
+
+  document.querySelectorAll('.nav-list a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (isMobile()) closeMenu();
+    });
+  });
 </script>
 </body>
 </html>
