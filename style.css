@@ -598,7 +598,7 @@ ul { list-style: none; }
   inset: 0;
   background-size: cover;
   background-position: center;
-  animation: lashesFade 8s infinite;
+  animation: lashesFade 14s infinite;
 }
 
 #lashes::before {
@@ -607,7 +607,7 @@ ul { list-style: none; }
 
 #lashes::after {
   background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('img/eyelash/pexels-milangel-melendez-1162121836-21412169.jpg');
-  animation-delay: 4s;
+  animation-delay: 7s;
 }
 
 @keyframes lashesFade {
