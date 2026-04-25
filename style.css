@@ -434,7 +434,7 @@ ul { list-style: none; }
 }
 
 #manicures .bg-slideshow {
-  filter: blur(1.5px) brightness(0.38) saturate(0.7);
+  filter: blur(1.5px) brightness(0.52) saturate(0.7);
 }
 
 #manicures::after {
