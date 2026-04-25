@@ -574,7 +574,27 @@
     }
   }, { passive: true });
 
-  // On nav link click: close menu first, then scroll after animation finishes
+  function slowScrollTo(target, duration) {
+    const start = window.scrollY;
+    const end = target.getBoundingClientRect().top + window.scrollY;
+    const distance = end - start;
+    const startTime = performance.now();
+
+    function easeInOut(t) {
+      return t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+    }
+
+    function step(now) {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      window.scrollTo(0, start + distance * easeInOut(progress));
+      if (progress < 1) requestAnimationFrame(step);
+    }
+
+    requestAnimationFrame(step);
+  }
+
+  // On nav link click: close menu first, then scroll slowly after animation finishes
   document.querySelectorAll('.nav-list a').forEach(link => {
     link.addEventListener('click', (e) => {
       if (!isMobile()) return;
@@ -585,11 +605,11 @@
         setTimeout(() => {
           const target = document.querySelector(href);
           if (target) {
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            slowScrollTo(target, 1000);
             target.classList.add('section-reveal');
-            setTimeout(() => target.classList.remove('section-reveal'), 900);
+            setTimeout(() => target.classList.remove('section-reveal'), 1200);
           }
-        }, 320);
+        }, 350);
       }
     });
   });
