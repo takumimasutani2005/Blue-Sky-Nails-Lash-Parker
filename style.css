@@ -177,10 +177,19 @@ ul { list-style: none; }
 /* Mobile nav open state */
 @media (max-width: 900px) {
   .hamburger { display: flex; }
-  .nav, .nav-cta { display: none; }
+  .nav, .nav-cta {
+    display: flex;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: max-height 0.35s ease, opacity 0.3s ease;
+  }
   .site-header.open .nav,
   .site-header.open .nav-cta {
-    display: flex;
+    max-height: 500px;
+    opacity: 1;
+    pointer-events: auto;
   }
   .nav-inner {
     flex-wrap: wrap;
