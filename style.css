@@ -555,9 +555,49 @@ ul { list-style: none; }
   overflow: hidden;
 }
 
+#brows .bg-slideshow {
+  filter: blur(1.5px) brightness(1.62) saturate(0.7);
+}
+
+#brows::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(0,0,0,0.45) 0%, rgba(10,5,0,0.25) 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+
 #brows .container {
   position: relative;
   z-index: 1;
+}
+
+#brows .mani-item {
+  padding: 38px 42px;
+  border-right: 1px solid rgba(201,168,76,0.5);
+  border-bottom: 1px solid rgba(201,168,76,0.5);
+}
+
+#brows .mani-menu {
+  border-top: 1px solid rgba(201,168,76,0.5);
+  border-left: 1px solid rgba(201,168,76,0.5);
+}
+
+#brows .mani-name {
+  color: #ffffff;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.7);
+  letter-spacing: 0.04em;
+}
+
+#brows .mani-price {
+  color: var(--gold-light);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+}
+
+#brows .mani-desc {
+  color: rgba(220,210,195,0.82);
+  line-height: 1.7;
 }
 
 .mani-combo {
@@ -646,11 +686,13 @@ ul { list-style: none; }
 
 #lashes::before {
   background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('img/eyelash/pexels-estoymhrb-20765765.jpg');
+  filter: blur(1.5px) saturate(0.7);
 }
 
 #lashes::after {
   background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('img/eyelash/pexels-milangel-melendez-1162121836-21412169.jpg');
   animation-delay: 7s;
+  filter: blur(1.5px) saturate(0.7);
 }
 
 @keyframes lashesFade {
@@ -664,8 +706,34 @@ ul { list-style: none; }
   z-index: 1;
 }
 
-#lashes .section-title h2 {
+#lashes .section-title h2,
+#lashes .gold-label {
   color: #fff;
+}
+
+#lashes .mani-item {
+  padding: 38px 42px;
+  border-right: 1px solid rgba(201,168,76,0.5);
+  border-bottom: 1px solid rgba(201,168,76,0.5);
+}
+
+#lashes .mani-menu {
+  border-top: 1px solid rgba(201,168,76,0.5);
+  border-left: 1px solid rgba(201,168,76,0.5);
+}
+
+#lashes .mani-category {
+  text-shadow: 0 1px 10px rgba(0,0,0,0.7);
+  letter-spacing: 0.05em;
+}
+
+#lashes .mani-sublist li span {
+  color: rgba(220,210,195,0.82);
+}
+
+#lashes .mani-sublist li strong {
+  color: var(--gold-light);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
 }
 
 .lashes-content {
