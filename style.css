@@ -433,6 +433,49 @@ ul { list-style: none; }
   color: #fff;
 }
 
+#manicures .bg-slideshow {
+  filter: blur(1.5px) brightness(0.38) saturate(0.7);
+}
+
+#manicures::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, rgba(0,0,0,0.45) 0%, rgba(10,5,0,0.25) 100%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+#manicures .mani-item {
+  padding: 38px 42px;
+  border-right: 1px solid rgba(201,168,76,0.5);
+  border-bottom: 1px solid rgba(201,168,76,0.5);
+}
+
+#manicures .mani-menu {
+  border-top: 1px solid rgba(201,168,76,0.5);
+  border-left: 1px solid rgba(201,168,76,0.5);
+}
+
+#manicures .mani-name {
+  font-size: 1.35rem;
+  color: #ffffff;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.7);
+  letter-spacing: 0.04em;
+}
+
+#manicures .mani-price {
+  color: var(--gold-light);
+  text-shadow: 0 1px 8px rgba(0,0,0,0.5);
+  font-size: 1.35rem;
+}
+
+#manicures .mani-desc {
+  color: rgba(255,255,255,0.88);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
 .mani-menu {
   list-style: none;
   display: grid;
