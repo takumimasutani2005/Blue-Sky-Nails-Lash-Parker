@@ -961,6 +961,38 @@ ul { list-style: none; }
   transform: scale(1.05);
 }
 
+.gallery-hidden {
+  display: none;
+}
+
+.gallery-load-more {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn-load-more {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 12px 36px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-load-more:hover {
+  background: var(--gold);
+  color: var(--black);
+}
+
+.btn-load-more.hidden {
+  display: none;
+}
+
 /* ===========================
    CONTACT
 =========================== */
