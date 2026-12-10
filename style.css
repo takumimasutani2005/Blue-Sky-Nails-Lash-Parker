@@ -1038,6 +1038,8 @@ ul { list-style: none; }
 
 .contact-block a:hover { color: var(--gold-dark); }
 
+.contact-block .booking-link { text-decoration: underline; text-underline-offset: 0.15em; }
+
 .btn-book-lg {
   display: inline-flex;
   align-items: center;
